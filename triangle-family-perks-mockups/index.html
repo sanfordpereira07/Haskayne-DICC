@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Triangle Family Perks — App Mockups</title>
+<!--
+  Static presentation mockups (no interactivity). Rendered to PNG by render.js.
+  Phones are drawn at 1:1 iPhone 15 Pro points (393 x 852 screen).
+  Brand marks are stylised approximations: swap in official Canadian Tire /
+  Triangle Rewards / Sport Chek / Mark's assets before external publication.
+-->
+<style>
+:root{
+  --red:#D91E2A; --red-deep:#B3141F; --red-tint:#FDECEE;
+  --ink:#111113; --ink-2:#3C3C43; --mute:#7C7C84; --mute-2:#A1A1A8;
+  --line:#ECECF0; --bg:#F2F2F5; --chip:#F4F4F6;
+  --green:#1E9E55; --green-ink:#14803F; --green-tint:#E5F5EC;
+  --sh:0 1px 2px rgba(17,17,19,.04), 0 0 0 1px rgba(17,17,19,.045);
+  --font:"Inter",-apple-system,"SF Pro Text","Helvetica Neue",Arial,sans-serif;
+  --font-d:"Inter Display","Inter",-apple-system,"SF Pro Display","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;background:#fff;font-family:var(--font);color:var(--ink);
+  -webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
+html.transparent,html.transparent body{background:transparent}
+
+/* ───────── Stage ───────── */
+.stage{width:1920px;height:1080px;display:flex;align-items:center;justify-content:center;gap:196px}
+.unit{display:flex;flex-direction:column;align-items:center;gap:44px}
+.label{font:600 26px/1 var(--font-d);letter-spacing:-.01em;color:var(--ink);white-space:nowrap}
+.label i{font-style:normal;color:var(--red);margin-right:2px}
+html.solo .label{visibility:hidden}
+
+/* ───────── iPhone frame ───────── */
+.phone{position:relative;width:417px;height:876px;padding:12px;border-radius:68px;background:#060607;
+  box-shadow:
+    0 0 0 1.5px #55555b,           /* titanium rim */
+    0 0 0 3px #0b0b0d,
+    inset 0 0 0 1.5px #26262a,
+    0 60px 80px -44px rgba(0,0,0,.34),
+    0 24px 36px -24px rgba(0,0,0,.22)}
+.phone .btn{position:absolute;width:4px;border-radius:2px;background:linear-gradient(90deg,#2a2a2f,#121214)}
+.phone .btn.l{left:-7px}.phone .btn.r{right:-7px;background:linear-gradient(270deg,#2a2a2f,#121214)}
+.screen{position:relative;width:393px;height:852px;border-radius:56px;overflow:hidden;background:var(--bg)}
+.island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:124px;height:36px;border-radius:20px;background:#000;z-index:50}
+.status{position:absolute;top:0;left:0;right:0;height:58px;z-index:40;pointer-events:none}
+.status .t{position:absolute;left:0;top:0;width:134px;height:58px;display:flex;align-items:center;justify-content:center;
+  font:600 17px/1 var(--font);letter-spacing:-.01em;padding-top:1px}
+.status .ic{position:absolute;right:0;top:0;width:134px;height:58px;display:flex;align-items:center;justify-content:center;gap:6px;padding-top:1px}
+.home-ind{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:140px;height:5px;border-radius:3px;background:#0b0b0c;z-index:60}
+
+/* ───────── Shared UI ───────── */
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.card{background:#fff;border-radius:18px;box-shadow:var(--sh)}
+.logo-mark{width:34px;height:31px;flex:none}
+.ok{width:24px;height:24px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;flex:none}
+.ok svg.i{width:14px;height:14px;stroke-width:3}
+.cta{display:flex;align-items:center;justify-content:center;gap:9px;border-radius:15px;background:var(--red);color:#fff;
+  font:600 17px/1 var(--font);letter-spacing:-.01em;box-shadow:0 10px 18px -10px rgba(217,30,42,.75)}
+.cta svg.i{width:20px;height:20px;stroke-width:2}
+
+/* ───────── Phone 1 · Home ───────── */
+.hdr{margin-top:59px;height:40px;padding:0 16px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:9px}
+.brand b{font:700 19px/1 var(--font-d);letter-spacing:-.025em}
+.brand b span{font-weight:400;color:#55555b}
+.hdr-actions{display:flex;gap:8px}
+.circ{position:relative;width:36px;height:36px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:var(--sh)}
+.circ .dot{position:absolute;top:7px;right:8px;width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 2px #fff}
+.circ.av{background:var(--ink);color:#fff;font:600 14px/1 var(--font)}
+.hello{padding:12px 16px 0;font:700 27px/31px var(--font-d);letter-spacing:-.03em}
+.money{margin:12px 16px 0;height:62px;padding:0 12px 0 14px;display:flex;align-items:center;justify-content:space-between}
+.money .l{display:flex;align-items:center;gap:11px}
+.coin{width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:700 16px/1 var(--font-d)}
+.money small{display:block;font:500 12px/1 var(--font);color:var(--mute);margin-bottom:4px}
+.money strong{display:block;font:700 24px/1 var(--font-d);letter-spacing:-.03em}
+.pill-btn{height:32px;padding:0 13px;border-radius:16px;background:var(--bg);font:600 13px/32px var(--font);display:flex;align-items:center;gap:2px}
+.pill-btn svg.i{width:14px;height:14px;stroke-width:2.4;color:var(--mute)}
+.sec{display:flex;justify-content:space-between;align-items:baseline;padding:0 20px;margin-top:15px}
+.sec b{font:600 15px/1 var(--font);letter-spacing:-.01em}
+.sec a{font:600 13px/1 var(--font);color:var(--red)}
+.p2sec{margin-top:15px}
+.sec a.gr{color:var(--green-ink)}
+.offers{display:flex;gap:10px;margin:9px 0 0 16px;overflow:hidden}
+.offer{width:152px;height:62px;flex:none;padding:0 11px;display:flex;gap:9px;align-items:center}
+.offer .o-i{width:30px;height:30px;border-radius:9px;background:var(--red-tint);color:var(--red);display:grid;place-items:center;flex:none}
+.offer .o-i svg.i{width:17px;height:17px}
+.offer b{display:block;font:700 15px/17px var(--font-d);letter-spacing:-.02em}
+.offer span{display:block;font:500 11.5px/14px var(--font);color:var(--mute);margin-top:1px}
+
+.promo{margin:13px 16px 0;border-radius:22px;background:#fff;overflow:hidden;
+  box-shadow:0 14px 26px -16px rgba(217,30,42,.55),0 0 0 1px rgba(17,17,19,.06)}
+.promo-top{position:relative;background:var(--red);color:#fff;padding:14px 16px 16px;overflow:hidden}
+.promo-top .wm{position:absolute;right:-34px;bottom:-46px;width:170px;height:152px;opacity:.13}
+.eyebrow{position:relative;display:flex;align-items:center;gap:8px;font:700 10.5px/1 var(--font);letter-spacing:.13em;text-transform:uppercase}
+.eyebrow .new{background:#fff;color:var(--red);padding:3px 6px;border-radius:5px;font-size:9.5px;letter-spacing:.1em}
+.promo h2{position:relative;margin-top:11px;font:700 25px/28px var(--font-d);letter-spacing:-.03em}
+.promo-body{padding:13px 16px 13px}
+.promo-body p{font:400 13px/18.5px var(--font);color:var(--ink-2)}
+.bills{display:flex;gap:8px;margin-top:12px}
+.chip{flex:1;height:34px;border-radius:11px;background:var(--chip);display:flex;align-items:center;justify-content:center;gap:7px;font:600 12.5px/1 var(--font)}
+.chip svg.i{width:18px;height:18px;color:var(--red)}
+.tiers-h{display:flex;justify-content:space-between;align-items:baseline;margin-top:14px;font:600 12px/1 var(--font)}
+.tiers-h span{color:var(--mute);font-weight:500}
+.tiers-h b{color:var(--red);font-weight:600}
+.tiers{display:flex;gap:8px;margin-top:8px}
+.tier{flex:1;border-radius:12px;background:var(--chip);padding:8px 10px 9px}
+.tier .k{display:flex;align-items:center;justify-content:space-between;font:500 11px/1 var(--font);color:var(--mute);white-space:nowrap}
+.tier .k svg.i{width:12px;height:12px;stroke-width:2.6;color:var(--mute-2)}
+.tier .v{display:flex;align-items:baseline;gap:3px;margin-top:6px;white-space:nowrap}
+.tier .v b{font:700 21px/1 var(--font-d);letter-spacing:-.03em;color:var(--red)}
+.tier .v span{font:500 11px/1 var(--font);color:var(--mute)}
+.promo .cta{height:50px;margin-top:14px}
+.tag{margin-top:10px;text-align:center;font:500 11.5px/1 var(--font);color:var(--mute)}
+
+.tabbar{position:absolute;left:0;right:0;bottom:0;height:83px;background:rgba(255,255,255,.96);border-top:.5px solid rgba(17,17,19,.14);display:flex;padding:7px 6px 0;z-index:20}
+.tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font:500 10px/12px var(--font);color:#8A8A90}
+.tab svg.i{width:26px;height:26px;stroke-width:1.7}
+.tab.on{color:var(--red)}
+.tab.on svg.i{fill:currentColor;fill-opacity:.14;stroke-width:1.9}
+
+/* ───────── Phone 2 · Dashboard ───────── */
+.nav{margin-top:59px;height:44px;padding:0 16px 0 10px;display:flex;align-items:center;justify-content:space-between}
+.back{display:flex;align-items:center;color:var(--red);font:500 17px/1 var(--font);letter-spacing:-.01em}
+.back svg.i{width:24px;height:24px;stroke-width:2.2}
+.circ.sm{width:32px;height:32px}
+.circ.sm svg.i{width:17px;height:17px;color:var(--ink-2)}
+.title{padding:2px 16px 0;display:flex;align-items:center;justify-content:space-between}
+.title h1{font:700 31px/36px var(--font-d);letter-spacing:-.035em}
+.live{display:flex;align-items:center;gap:6px;height:26px;padding:0 10px 0 9px;border-radius:13px;background:var(--green-tint);color:var(--green-ink);font:600 12px/1 var(--font)}
+.live i{width:7px;height:7px;border-radius:50%;background:var(--green)}
+.sum{position:relative;margin:12px 16px 0;border-radius:22px;background:var(--ink);color:#fff;padding:19px 18px 17px;overflow:hidden}
+.sum .sum-logo{position:absolute;right:18px;top:20px;width:38px;height:35px}
+.sum .amt{position:relative;font:700 46px/1 var(--font-d);letter-spacing:-.04em}
+.sum .amt small{font:500 18px/1 var(--font);letter-spacing:-.01em;color:var(--mute-2);margin-left:2px}
+.sum .cap{position:relative;margin-top:8px;font:500 13.5px/1 var(--font);color:#B9B9C1}
+.sum hr{position:relative;border:0;height:1px;background:rgba(255,255,255,.14);margin:15px 0 14px}
+.sum .rw{position:relative;display:flex;align-items:center;justify-content:space-between}
+.sum .rw .a{display:flex;align-items:center;gap:9px;font:500 15px/1 var(--font);color:#E4E4E8}
+.sum .rw .a b{background:var(--red);color:#fff;border-radius:9px;padding:6px 11px 7px;font:700 20px/1 var(--font-d);letter-spacing:-.02em}
+.sum .rw .b{font:500 12px/1 var(--font);color:var(--mute-2)}
+.pay{margin:9px 16px 0}
+.row{display:flex;align-items:center;gap:12px;height:62px;padding:0 14px}
+.row+.row{border-top:1px solid var(--line)}
+.row .ico{width:40px;height:40px;border-radius:12px;background:var(--red-tint);color:var(--red);display:grid;place-items:center;flex:none}
+.row .ico svg.i{width:21px;height:21px}
+.row .t b{display:block;font:600 15px/1 var(--font);letter-spacing:-.01em}
+.row .t span{display:block;margin-top:5px;font:500 12px/1 var(--font);color:var(--mute)}
+.row .amt{margin-left:auto;font:700 15px/1 var(--font-d);letter-spacing:-.01em}
+.row .amt small{font:500 12.5px/1 var(--font);color:var(--mute);letter-spacing:0}
+.prog{margin:12px 16px 0;padding:16px 16px 15px}
+.prog h3{font:700 21px/24px var(--font-d);letter-spacing:-.03em}
+.prog p{margin-top:3px;font:400 13.5px/19px var(--font);color:var(--ink-2)}
+.bar-h{display:flex;justify-content:space-between;align-items:baseline;margin-top:14px;font:600 12.5px/1 var(--font);color:var(--mute)}
+.bar-h b{color:var(--red);font:700 15px/1 var(--font-d);letter-spacing:-.01em}
+.bar{height:10px;border-radius:5px;background:#E8E8EC;margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;width:67%;border-radius:5px;background:var(--red)}
+.months{display:flex;margin-top:13px}
+.m{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center}
+.m .n{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#fff}
+.m .n svg.i{width:15px;height:15px;stroke-width:3}
+.m.pend .n{background:#fff;border:1.8px dashed #B5B5BC;color:#8F8F97}
+.m.pend .n svg.i{width:15px;height:15px;stroke-width:2.2}
+.m b{margin-top:6px;font:600 13px/1 var(--font)}
+.m span{margin-top:4px;font:500 12px/1 var(--font);color:var(--green-ink)}
+.m.pend span{color:var(--mute)}
+.lockv{position:relative;margin:12px 16px 0;height:84px;border-radius:18px;background:#E6E6EA;display:flex;align-items:center;padding:0 0 0 16px;gap:13px;color:#8D8D95;overflow:hidden}
+.lockv .lk{width:44px;height:44px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}
+.lockv .lk svg.i{width:21px;height:21px}
+.lockv .mid b{display:block;font:700 30px/1 var(--font-d);letter-spacing:-.035em}
+.lockv .mid span{display:block;margin-top:6px;font:600 9.5px/1 var(--font);letter-spacing:.14em}
+.lockv .div{position:absolute;right:104px;top:10px;bottom:10px;border-left:2px dashed #C9C9CF}
+.lockv .nt{position:absolute;right:94px;width:20px;height:20px;border-radius:50%;background:var(--bg)}
+.lockv .nt.u{top:-10px}.lockv .nt.d{bottom:-10px}
+.lockv .rt{position:absolute;right:0;width:104px;text-align:center;font:600 12px/16px var(--font);color:#7A7A82}
+.lockv .rt i{display:block;font:700 9.5px/1 var(--font);font-style:normal;letter-spacing:.14em;color:var(--red);margin-bottom:5px}
+
+/* ───────── Phone 3 · Redeem ───────── */
+.p3-nav{margin-top:59px;height:44px;padding:0 16px;display:flex;align-items:center;justify-content:space-between}
+.p3-title{padding:4px 16px 0;font:700 28px/32px var(--font-d);letter-spacing:-.035em}
+.voucher{position:relative;margin:18px 16px 0;height:226px;border-radius:24px;background:var(--red);color:#fff;overflow:hidden;
+  box-shadow:0 22px 34px -20px rgba(217,30,42,.8)}
+.voucher .wm{position:absolute;right:-64px;top:-62px;width:220px;height:196px;opacity:.12}
+.voucher .vt{position:absolute;left:20px;top:18px;display:flex;align-items:center;gap:8px;font:700 10.5px/1 var(--font);letter-spacing:.13em;text-transform:uppercase}
+.voucher .vt .lm{width:22px;height:20px;background:#fff;border-radius:6px;display:grid;place-items:center}
+.voucher .vt .lm svg{width:15px;height:14px}
+.voucher .amt{position:absolute;left:0;right:0;top:50px;text-align:center;font:800 92px/1 var(--font-d);letter-spacing:-.05em}
+.voucher .cap{position:absolute;left:0;right:0;top:146px;text-align:center;font:600 13px/1 var(--font);letter-spacing:.2em}
+.voucher .perf{position:absolute;left:22px;right:22px;top:178px;border-top:2px dashed rgba(255,255,255,.5)}
+.voucher .nt{position:absolute;top:168px;width:22px;height:22px;border-radius:50%;background:var(--bg)}
+.voucher .nt.l{left:-11px}.voucher .nt.r{right:-11px}
+.voucher .conf{position:absolute;left:50%;top:184px;transform:translateX(-50%);height:32px;padding:0 14px 0 8px;border-radius:16px;background:#fff;color:var(--green-ink);
+  display:flex;align-items:center;gap:8px;font:600 13px/1 var(--font);white-space:nowrap;letter-spacing:-.005em}
+.voucher .conf .ok{width:18px;height:18px}
+.voucher .conf .ok svg.i{width:11px;height:11px;stroke-width:3.4}
+.choose{padding:0 20px;margin-top:24px;font:700 20px/1 var(--font-d);letter-spacing:-.025em}
+.opts{margin:12px 16px 0;display:flex;flex-direction:column;gap:11px}
+.opt{position:relative;height:76px;border-radius:16px;background:#fff;box-shadow:var(--sh);display:flex;align-items:center;gap:12px;padding:0 14px 0 12px}
+.opt.sel{box-shadow:0 0 0 2px var(--red),0 10px 18px -12px rgba(217,30,42,.5)}
+.opt .sel-badge{position:absolute;top:-8px;right:-6px;width:22px;height:22px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;box-shadow:0 0 0 2.5px var(--bg)}
+.opt .sel-badge svg.i{width:12px;height:12px;stroke-width:3.2}
+.bl{width:48px;height:48px;border-radius:13px;flex:none;display:grid;place-items:center;overflow:hidden}
+.bl.ct{background:#fff;box-shadow:inset 0 0 0 1px var(--line)}
+.bl.ct svg{width:34px;height:31px}
+.bl.sc{background:#fff;box-shadow:inset 0 0 0 1px var(--line);color:var(--red);font:800 italic 11.5px/1 var(--font-d);letter-spacing:-.01em;text-align:left;padding-left:1px}
+.bl.sc span{display:block}
+.bl.sc span+span{margin-top:2px;padding-left:5px}
+.bl.mk{background:var(--red);color:#fff;font:800 13.5px/1 var(--font-d);letter-spacing:-.04em}
+.opt .t{flex:1;min-width:0}
+.opt .t b{display:block;font:700 16px/1 var(--font-d);letter-spacing:-.02em}
+.opt .t span{display:block;margin-top:6px;font:500 12.5px/16px var(--font);color:var(--mute)}
+.opt .pi{width:38px;height:38px;border-radius:50%;background:var(--bg);color:var(--ink);display:grid;place-items:center;flex:none}
+.opt.sel .pi{background:var(--red-tint);color:var(--red)}
+.opt .pi svg.i{width:20px;height:20px;stroke-width:1.7}
+.p3 .cta{height:56px;margin:20px 16px 0}
+.foot{margin:14px 34px 0;text-align:center;font:500 12.5px/17px var(--font);color:var(--mute);letter-spacing:-.005em}
+</style>
+</head>
+<body>
+
+<!-- ───────── Icon & brand sprite ───────── -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <polygon id="leafp" points="50,0 57,15 63,10 62,30 80,20 77,42 98,37 89,54 96,62 72,68 75,80 54,72 52.5,100 47.5,100 46,72 25,80 28,68 4,62 11,54 2,37 23,42 20,20 38,30 37,10 43,15" stroke-linejoin="round"/>
+    <!-- stroke-only triangle outline for watermarks -->
+    <polygon id="tri-out" points="50,6 94,88 6,88" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/>
+  </defs>
+  <symbol id="logo" viewBox="0 0 40 36">
+    <polygon points="20,3 37.5,32.5 2.5,32.5" fill="#D91E2A" stroke="#D91E2A" stroke-width="3.2" stroke-linejoin="round"/>
+    <g transform="translate(10.9,12.6) scale(.182)"><use href="#leafp" fill="#fff" stroke="#fff" stroke-width="2"/></g>
+  </symbol>
+  <symbol id="logo-red" viewBox="0 0 40 36"><!-- leaf-only, for white tile on red -->
+    <g transform="translate(10,8) scale(.2)"><use href="#leafp" fill="#D91E2A" stroke="#D91E2A" stroke-width="2"/></g>
+  </symbol>
+
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.8"/><path d="M10.5 18.3h3"/></symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2.6 9.2a13.8 13.8 0 0 1 18.8 0"/><path d="M5.9 12.6a9.2 9.2 0 0 1 12.2 0"/><path d="M9.1 15.9a4.7 4.7 0 0 1 5.8 0"/><circle cx="12" cy="19.2" r=".8" fill="currentColor"/></symbol>
+  <symbol id="i-house" viewBox="0 0 24 24"><path d="M3.5 11 12 3.8 20.5 11"/><path d="M5.8 9.4V20h12.4V9.4"/><path d="M12.9 11.8 10.4 15.2h3.2l-2.5 3.4"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.6 1.6H4.4z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></symbol>
+  <symbol id="i-chev-r" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.8 4.6 4.6L19 7.6"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.6"/><path d="M8.2 10.5V8a3.8 3.8 0 0 1 7.6 0v2.5"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.2"/><circle cx="12" cy="7.9" r=".6" fill="currentColor"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v8.4a.6.6 0 0 1-.6.6H15v-5.4H9V20H4.6a.6.6 0 0 1-.6-.6z"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3.5 12.2V4.6a1 1 0 0 1 1-1h7.6l8.3 8.3a1 1 0 0 1 0 1.4l-6.6 6.6a1 1 0 0 1-1.4 0z"/><circle cx="8.2" cy="8.2" r="1.3"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3.2"/><path d="M3 10.2h18"/><circle cx="16.6" cy="14.7" r="1" fill="currentColor"/></symbol>
+  <symbol id="i-flyer" viewBox="0 0 24 24"><path d="M6 3.5h9l4 4V20.5H6z"/><path d="M9 11.2h7M9 14.6h7M9 18h4"/></symbol>
+  <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5.5" cy="12" r="1.5" fill="currentColor"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><circle cx="18.5" cy="12" r="1.5" fill="currentColor"/></symbol>
+  <symbol id="i-tire" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5.6"/><g fill="currentColor" stroke="none"><circle cx="12" cy="8.9" r=".95"/><circle cx="14.95" cy="11.05" r=".95"/><circle cx="13.8" cy="14.5" r=".95"/><circle cx="10.2" cy="14.5" r=".95"/><circle cx="9.05" cy="11.05" r=".95"/></g></symbol>
+  <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/><path d="M5.7 5.7a9 9 0 0 1 0 12.6M18.3 5.7a9 9 0 0 0 0 12.6"/></symbol>
+  <symbol id="i-tee" viewBox="0 0 24 24"><path d="M8.6 3.8 3.4 6.4l1.9 4.2 2.7-1V20h8V9.6l2.7 1 1.9-4.2-5.2-2.6c-.6 1.4-1.7 2.1-3.4 2.1S9.2 5.2 8.6 3.8z"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9.6 5.6 4h12.8L20 9.6"/><path d="M4 9.6a2.67 2.67 0 0 0 5.33 0 2.67 2.67 0 0 0 5.34 0 2.67 2.67 0 0 0 5.33 0"/><path d="M5.5 12.6V20h13v-7.4"/><path d="M10 20v-4.6h4V20"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3 5.5 13.5H12L11 21l7.5-10.5H12z"/></symbol>
+</svg>
+
+<div class="stage">
+
+  <!-- ═════════════ PHONE 1 · ACTIVATE ═════════════ -->
+  <div class="unit">
+    <div class="phone" id="phone1">
+      <span class="btn l" style="top:132px;height:30px"></span><span class="btn l" style="top:190px;height:58px"></span><span class="btn l" style="top:262px;height:58px"></span><span class="btn r" style="top:218px;height:92px"></span>
+      <div class="screen">
+        <div class="island"></div>
+        <div class="status">
+          <div class="t">9:41</div>
+          <div class="ic">
+            <svg width="18" height="12" viewBox="0 0 18 12" fill="#000"><rect y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" width="3" height="12" rx="1"/></svg>
+            <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round"><path d="M1.3 4.2a10.2 10.2 0 0 1 14.4 0"/><path d="M3.9 6.9a6.6 6.6 0 0 1 9.2 0"/><circle cx="8.5" cy="10.1" r=".9" fill="#000" stroke="none"/></svg>
+            <svg width="27" height="13" viewBox="0 0 27 13"><rect x=".5" y=".5" width="23" height="12" rx="3.8" fill="none" stroke="#000" opacity=".4"/><rect x="2" y="2" width="20" height="9" rx="2.5" fill="#000"/><path d="M25 4.5v4c.8-.3 1.5-1.1 1.5-2s-.7-1.7-1.5-2z" fill="#000" opacity=".45"/></svg>
+          </div>
+        </div>
+
+        <div class="hdr">
+          <div class="brand">
+            <svg class="logo-mark"><use href="#logo"/></svg>
+            <b>Triangle <span>Rewards</span></b>
+          </div>
+          <div class="hdr-actions">
+            <div class="circ"><svg class="i"><use href="#i-bell"/></svg><i class="dot"></i></div>
+            <div class="circ av">A</div>
+          </div>
+        </div>
+
+        <div class="hello">Good morning, Alex</div>
+
+        <div class="card money">
+          <div class="l">
+            <div class="coin">$</div>
+            <div><small>CT Money</small><strong>$47.85</strong></div>
+          </div>
+          <div class="pill-btn">Redeem <svg class="i"><use href="#i-chev-r"/></svg></div>
+        </div>
+
+        <div class="sec"><b>Offers for you</b><a>See all</a></div>
+        <div class="offers">
+          <div class="card offer"><div class="o-i"><svg class="i"><use href="#i-ball"/></svg></div><div><b>5× CT Money</b><span>Sport Chek gear</span></div></div>
+          <div class="card offer"><div class="o-i"><svg class="i"><use href="#i-tee"/></svg></div><div><b>20% off</b><span>Work boots</span></div></div>
+          <div class="card offer"><div class="o-i"><svg class="i"><use href="#i-tire"/></svg></div><div><b>$10 off $50</b><span>Auto care</span></div></div>
+        </div>
+
+        <div class="promo">
+          <div class="promo-top">
+            <svg class="wm" viewBox="0 0 100 100" style="color:#fff"><use href="#tri-out"/></svg>
+            <div class="eyebrow"><span class="new">New</span>Triangle Family Perks</div>
+            <h2>Make your bills<br>work for you.</h2>
+          </div>
+          <div class="promo-body">
+            <p>Switch two household bills to your Triangle Mastercard and unlock up to $45 in annual in-store rewards.</p>
+            <div class="bills">
+              <div class="chip"><svg class="i"><use href="#i-phone"/></svg>Mobile</div>
+              <div class="chip"><svg class="i"><use href="#i-wifi"/></svg>Internet</div>
+              <div class="chip"><svg class="i"><use href="#i-house"/></svg>Utilities</div>
+            </div>
+            <div class="tiers-h"><span>Monthly bills → annual voucher</span><b>Up to $45</b></div>
+            <div class="tiers">
+              <div class="tier"><div class="k">$100/month<svg class="i"><use href="#i-arrow-r"/></svg></div><div class="v"><b>$5</b><span>voucher</span></div></div>
+              <div class="tier"><div class="k">$200/month<svg class="i"><use href="#i-arrow-r"/></svg></div><div class="v"><b>$15</b><span>voucher</span></div></div>
+              <div class="tier"><div class="k">$300/month<svg class="i"><use href="#i-arrow-r"/></svg></div><div class="v"><b>$25</b><span>voucher</span></div></div>
+            </div>
+            <div class="cta">Activate Family Perks</div>
+            <div class="tag">Your everyday bills. Extraordinary rewards.</div>
+          </div>
+        </div>
+
+        <div class="tabbar">
+          <div class="tab on"><svg class="i"><use href="#i-home"/></svg>Home</div>
+          <div class="tab"><svg class="i"><use href="#i-tag"/></svg>Offers</div>
+          <div class="tab"><svg class="i"><use href="#i-wallet"/></svg>Wallet</div>
+          <div class="tab"><svg class="i"><use href="#i-flyer"/></svg>Flyer</div>
+          <div class="tab"><svg class="i"><use href="#i-more"/></svg>More</div>
+        </div>
+        <div class="home-ind"></div>
+      </div>
+    </div>
+    <div class="label"><i>01</i> — Activate</div>
+  </div>
+
+  <!-- ═════════════ PHONE 2 · RETAIN ═════════════ -->
+  <div class="unit">
+    <div class="phone" id="phone2">
+      <span class="btn l" style="top:132px;height:30px"></span><span class="btn l" style="top:190px;height:58px"></span><span class="btn l" style="top:262px;height:58px"></span><span class="btn r" style="top:218px;height:92px"></span>
+      <div class="screen">
+        <div class="island"></div>
+        <div class="status">
+          <div class="t">9:41</div>
+          <div class="ic">
+            <svg width="18" height="12" viewBox="0 0 18 12" fill="#000"><rect y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" width="3" height="12" rx="1"/></svg>
+            <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round"><path d="M1.3 4.2a10.2 10.2 0 0 1 14.4 0"/><path d="M3.9 6.9a6.6 6.6 0 0 1 9.2 0"/><circle cx="8.5" cy="10.1" r=".9" fill="#000" stroke="none"/></svg>
+            <svg width="27" height="13" viewBox="0 0 27 13"><rect x=".5" y=".5" width="23" height="12" rx="3.8" fill="none" stroke="#000" opacity=".4"/><rect x="2" y="2" width="20" height="9" rx="2.5" fill="#000"/><path d="M25 4.5v4c.8-.3 1.5-1.1 1.5-2s-.7-1.7-1.5-2z" fill="#000" opacity=".45"/></svg>
+          </div>
+        </div>
+
+        <div class="nav">
+          <div class="back"><svg class="i"><use href="#i-chev-l"/></svg>Home</div>
+          <div class="circ sm"><svg class="i"><use href="#i-info"/></svg></div>
+        </div>
+        <div class="title"><h1>My Family Perks</h1></div>
+
+        <div class="sum">
+          <svg class="sum-logo"><use href="#logo"/></svg>
+          <div class="amt">$200<small>/month</small></div>
+          <div class="cap">Qualifying recurring payments</div>
+          <hr>
+          <div class="rw">
+            <div class="a">Your reward: <b>$15</b></div>
+            <div class="b">Annual voucher</div>
+          </div>
+        </div>
+
+        <div class="sec p2sec"><b>Verified payments</b><a class="gr">2 of 2 connected</a></div>
+        <div class="card pay">
+          <div class="row">
+            <div class="ico"><svg class="i"><use href="#i-phone"/></svg></div>
+            <div class="t"><b>Mobile phone</b><span>Verified recurring</span></div>
+            <div class="amt">$85<small>/month</small></div>
+            <div class="ok"><svg class="i"><use href="#i-check"/></svg></div>
+          </div>
+          <div class="row">
+            <div class="ico"><svg class="i"><use href="#i-wifi"/></svg></div>
+            <div class="t"><b>Internet</b><span>Verified recurring</span></div>
+            <div class="amt">$115<small>/month</small></div>
+            <div class="ok"><svg class="i"><use href="#i-check"/></svg></div>
+          </div>
+        </div>
+
+        <div class="card prog">
+          <h3>You’re almost there!</h3>
+          <p>One more month until you unlock your $15 in-store voucher.</p>
+          <div class="bar-h"><span>3-month progress</span><b>67%</b></div>
+          <div class="bar"><i></i></div>
+          <div class="months">
+            <div class="m"><div class="n"><svg class="i"><use href="#i-check"/></svg></div><b>Month 1</b><span>Complete</span></div>
+            <div class="m"><div class="n"><svg class="i"><use href="#i-check"/></svg></div><b>Month 2</b><span>Complete</span></div>
+            <div class="m pend"><div class="n"><svg class="i"><use href="#i-clock"/></svg></div><b>Month 3</b><span>Pending</span></div>
+          </div>
+        </div>
+
+        <div class="lockv">
+          <div class="lk"><svg class="i"><use href="#i-lock"/></svg></div>
+          <div class="mid"><b>$15</b><span>FAMILY PERKS VOUCHER</span></div>
+          <i class="nt u"></i><i class="nt d"></i><i class="div"></i>
+          <div class="rt"><i>LOCKED</i>Unlocks after<br>Month 3</div>
+        </div>
+
+        <div class="home-ind"></div>
+      </div>
+    </div>
+    <div class="label"><i>02</i> — Retain</div>
+  </div>
+
+  <!-- ═════════════ PHONE 3 · REDEEM ═════════════ -->
+  <div class="unit">
+    <div class="phone p3" id="phone3">
+      <span class="btn l" style="top:132px;height:30px"></span><span class="btn l" style="top:190px;height:58px"></span><span class="btn l" style="top:262px;height:58px"></span><span class="btn r" style="top:218px;height:92px"></span>
+      <div class="screen">
+        <div class="island"></div>
+        <div class="status">
+          <div class="t">9:41</div>
+          <div class="ic">
+            <svg width="18" height="12" viewBox="0 0 18 12" fill="#000"><rect y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" width="3" height="12" rx="1"/></svg>
+            <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round"><path d="M1.3 4.2a10.2 10.2 0 0 1 14.4 0"/><path d="M3.9 6.9a6.6 6.6 0 0 1 9.2 0"/><circle cx="8.5" cy="10.1" r=".9" fill="#000" stroke="none"/></svg>
+            <svg width="27" height="13" viewBox="0 0 27 13"><rect x=".5" y=".5" width="23" height="12" rx="3.8" fill="none" stroke="#000" opacity=".4"/><rect x="2" y="2" width="20" height="9" rx="2.5" fill="#000"/><path d="M25 4.5v4c.8-.3 1.5-1.1 1.5-2s-.7-1.7-1.5-2z" fill="#000" opacity=".45"/></svg>
+          </div>
+        </div>
+
+        <div class="p3-nav">
+          <div class="circ sm"><svg class="i"><use href="#i-close"/></svg></div>
+        </div>
+        <div class="p3-title">Your reward is unlocked!</div>
+
+        <div class="voucher">
+          <svg class="wm" viewBox="0 0 100 100" style="color:#fff"><use href="#tri-out"/></svg>
+          <div class="vt"><span class="lm"><svg viewBox="0 0 40 36"><use href="#logo-red"/></svg></span>Triangle Family Perks</div>
+          <div class="amt">$15</div>
+          <div class="cap">FAMILY PERKS VOUCHER</div>
+          <i class="nt l"></i><i class="nt r"></i><div class="perf"></div>
+          <div class="conf"><span class="ok"><svg class="i"><use href="#i-check"/></svg></span>3 of 3 months completed</div>
+        </div>
+
+        <div class="choose">Choose your reward</div>
+        <div class="opts">
+          <div class="opt sel">
+            <span class="sel-badge"><svg class="i"><use href="#i-check"/></svg></span>
+            <div class="bl ct"><svg viewBox="0 0 40 36"><use href="#logo"/></svg></div>
+            <div class="t"><b>Canadian Tire</b><span>$15 toward your next tire rotation</span></div>
+            <div class="pi"><svg class="i"><use href="#i-tire"/></svg></div>
+          </div>
+          <div class="opt">
+            <div class="bl sc"><div><span>SPORT</span><span>CHEK</span></div></div>
+            <div class="t"><b>SportChek</b><span>$15 toward sporting equipment</span></div>
+            <div class="pi"><svg class="i"><use href="#i-ball"/></svg></div>
+          </div>
+          <div class="opt">
+            <div class="bl mk">Mark’s</div>
+            <div class="t"><b>Mark’s</b><span>$15 toward everyday essentials</span></div>
+            <div class="pi"><svg class="i"><use href="#i-tee"/></svg></div>
+          </div>
+        </div>
+
+        <div class="cta"><svg class="i"><use href="#i-store"/></svg>Redeem In-Store</div>
+        <div class="foot">Keep your recurring bills connected to earn your next annual reward.</div>
+
+        <div class="home-ind"></div>
+      </div>
+    </div>
+    <div class="label"><i>03</i> — Redeem</div>
+  </div>
+
+</div>
+</body>
+</html>
